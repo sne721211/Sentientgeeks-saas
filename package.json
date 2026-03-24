@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "parcel": "^2.16.4",
+    "sass": "^1.98.0"
+  },
+  "devDependencies": {
+    "@parcel/transformer-sass": "^2.16.4"
+  }
+}
